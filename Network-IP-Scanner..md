@@ -2,7 +2,7 @@
 
 From Command Line:
 
-ifconfig | grep broadcast | arp -a
+`ifconfig | grep broadcast | arp -a`
 
 Network Tools With GUI
 http://angryip.org/
