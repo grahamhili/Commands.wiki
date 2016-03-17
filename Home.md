@@ -4,3 +4,6 @@
 [Scan Network IP via Command Line or GUI Tool](https://github.com/grahamhili/Commands/wiki/Network-IP-SCAN)
 
 ### Bash Commands
+
+[Administer Linux Groups ](https://github.com/grahamhili/Commands/wiki/Administer--etc-group)
+
